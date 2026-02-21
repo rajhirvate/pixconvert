@@ -1,0 +1,50 @@
+{
+  "name": "PixConvert - Free Image Converter",
+  "short_name": "PixConvert",
+  "description": "Convert images instantly in your browser. JPG to PNG, PNG to WEBP, JPG to WEBP. No uploads, completely private, 100% free.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities", "photo"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "JPG to PNG",
+      "short_name": "JPG→PNG",
+      "description": "Convert JPG images to PNG format",
+      "url": "/jpg-to-png",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "PNG to WEBP",
+      "short_name": "PNG→WEBP",
+      "description": "Convert PNG images to WEBP format",
+      "url": "/png-to-webp",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "JPG to WEBP",
+      "short_name": "JPG→WEBP",
+      "description": "Convert JPG images to WEBP format",
+      "url": "/jpg-to-webp",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}

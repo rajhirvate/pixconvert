@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://pixconvert.net
+
+# Sitemaps
+Sitemap: https://pixconvert.net/sitemap.xml
